@@ -12,7 +12,9 @@ SlopTV isn't on the Play Store. You install it with **Downloader**, a free app t
    some TVs: Settings › Device Preferences › Security & restrictions).
 3. Open Downloader, enter the code **8937318** and install SlopTV when it asks.
 
-To update, open Downloader and enter the same code again: it installs the newest version and keeps your settings.
+To update: when a new version is out, SlopTV says so on its Home screen. Open Settings › About › Update. The first
+time, the TV asks you to allow SlopTV to install apps; then choose Update again. Entering the same code in Downloader
+works too. Your settings stay either way.
 
 Without Downloader: download `sloptv.apk` from [the latest release](https://github.com/LevPin/sloptv-releases/releases/latest)
 and open it on the TV with a file manager.
